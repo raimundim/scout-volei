@@ -2,3 +2,4 @@ Flask==2.2.5
 Werkzeug==2.2.3
 reportlab==3.6.12
 Flask-Cors==3.0.10
+gunicorn==21.2.0
